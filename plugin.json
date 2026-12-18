@@ -1,0 +1,17 @@
+{
+  "name": "hpe-curriculum-backward-design",
+  "displayName": "Thiết kế chương trình đào tạo và khung chuẩn đầu ra (Backward Design)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-curriculum-backward-design",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế chương trình đào tạo và khung chuẩn đầu ra (Backward Design) - Ứng dụng mô hình Thiết kế ngược (Backward Design - UbD) và Thang đo Bloom để xây dựng | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-curriculum-backward-design cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-curriculum-backward-design"
+  ]
+}
